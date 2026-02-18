@@ -9,6 +9,10 @@ export default function Signup() {
     const data = Object.fromEntries(fd.entries()); // missing multi-value input fields(checkbox)
     data.acquisition = acquisitionChannel; // check된 항목만
     console.log(data);
+
+    event.target.reset();
+    // To reset,
+    // calling reset event Or button type="reset"
   }
 
   return (
